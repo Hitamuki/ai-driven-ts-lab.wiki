@@ -1,5 +1,5 @@
 - [[home]]
-- [[Getting Started]]
+- Getting Started
   - [[初期セットアップ手順]]
   - [[必要ツール]]
 - Project Overview
