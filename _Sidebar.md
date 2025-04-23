@@ -21,9 +21,9 @@
     - [[モノレポ戦略]]
     - [[ドメイン駆動設計]]
   - Best Practices
-    - [[Git運用ルール]]
-    - [[Lint・Format・GitHooks]]
+    - [[コード品質]]
     - [[開発標準]]
+    - [[Git運用ルール]]
   - Frontend
     - [[Next.js]]
     - [[React Native]]
