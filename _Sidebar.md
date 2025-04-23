@@ -7,6 +7,8 @@
   - [[技術選定]]
   - [[タスク管理]]
   - [[GitHub運用ルール]]
+- Application
+  - [[アプリ開発]]
 - Document
   - [[設計書]]
   - [[MkDocs]]
@@ -21,7 +23,7 @@
   - Best Practices
     - [[Git運用ルール]]
     - [[Lint・Format・GitHooks]]
-    - [[命名規則ガイド]]
+    - [[開発標準]]
   - Frontend
     - [[Next.js]]
     - [[React Native]]
@@ -33,11 +35,18 @@
     - [[PostgreSQL]]
     - [[MongoDB]]
     - [[マイグレーション戦略]]
+  - Other
+    - [[LP]]
+    - [[バッチ]]
+    - [[ツール]]
+  - Development Tools
+    - [[ターミナル]]
   - Local Development Tips
     - [[Docker&DBTips]]
     - [[よく使うNxコマンド集]]
 - DevOps & Deployment
   - [[障害対応・監視ルール]]
+  - [[ライセンス]]
   - [[検証環境構成]]
   - [[本番環境構成]]
   - [[IaC]]
@@ -45,6 +54,7 @@
   - [[単体テスト]]
   - [[結合テスト]]
   - [[性能テスト]]
+  - [[E2Eテスト]]
 - Business
   - [[競合調査・差別化ポイント]]
   - [[マネタイズ]]
