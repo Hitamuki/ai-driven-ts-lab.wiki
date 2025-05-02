@@ -5,12 +5,7 @@
 - 「requirements.txt」でパッケージをインストール
   - pip install コマンドでインストールするパッケージ一覧を記述したファイル
 - GitHubPagesへデプロイ
-
-```bash
-mkdocs gh-deploy
-```
-
-- gh-pagesというブランチが出来る
+  - [mkdocs gh-deploy](https://www.mkdocs.org/user-guide/deploying-your-docs/)コマンドがあるが、GitHub Actionsでデプロイしたい
 
 ## 参照
 
