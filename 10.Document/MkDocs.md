@@ -1,5 +1,8 @@
-## 記録
+## 記録_環境構築
 
+- .venvで仮想環境作成
+- fishシェルでアクティベート
+- 「requirements.txt」でパッケージをインストール
 - GitHubPagesへデプロイ
 
 ```bash
