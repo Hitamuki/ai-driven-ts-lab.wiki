@@ -12,7 +12,6 @@
 - Document
   - [[設計書]]
   - [[MkDocs]]
-  - [[Hugo]]
 - Development
   - AI駆動開発
     - [[AI駆動開発]]
