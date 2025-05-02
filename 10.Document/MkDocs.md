@@ -1,3 +1,10 @@
+## 記録
+
+- GitHubPagesへデプロイ
+
+```bash
+mkdocs gh-deploy
+```
 
 ## 参照
 
