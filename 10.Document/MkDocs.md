@@ -3,6 +3,7 @@
 - .venvで仮想環境作成
 - fishシェルでアクティベート
 - 「requirements.txt」でパッケージをインストール
+  - pip install コマンドでインストールするパッケージ一覧を記述したファイル
 - GitHubPagesへデプロイ
 
 ```bash
