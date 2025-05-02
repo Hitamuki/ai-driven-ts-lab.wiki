@@ -6,6 +6,8 @@
 mkdocs gh-deploy
 ```
 
+- gh-pagesというブランチが出来る
+
 ## 参照
 
 | リンク | 備考 |
