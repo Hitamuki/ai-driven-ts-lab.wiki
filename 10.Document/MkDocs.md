@@ -12,3 +12,4 @@
 | リンク | 備考 |
 | - | - |
 | [MkDocsによるドキュメント作成](https://zenn.dev/mebiusbox/articles/81d977a72cee01) ||
+| [Google Fontの概要](https://tokoton.biz/blog/recommended-google-fonts-for-web-design/)            |      |
