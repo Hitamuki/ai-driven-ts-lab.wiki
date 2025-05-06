@@ -24,7 +24,7 @@
     - [[開発標準]]
     - [[Git運用ルール]]
   - TypeScript
-    - [[Full-Stack TypeScript]]
+    - [[Full‐Stack TypeScript]]
   - Frontend
     - [[Next.js]]
     - [[React Native]]
