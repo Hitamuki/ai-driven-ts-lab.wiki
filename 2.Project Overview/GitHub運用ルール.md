@@ -1,5 +1,9 @@
 ## Issues
 
+### Sub-Issues
+
+イシュー間に階層関係を作成
+
 ## Projects
 
 ## Wiki
