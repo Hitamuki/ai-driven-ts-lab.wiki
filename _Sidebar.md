@@ -34,6 +34,7 @@
     - [[API設計]]
     - [[認証・認可]]
     - [[NestJS]]
+    - [[バックエンドライブラリ]]
   - Database
     - [[PostgreSQL]]
     - [[MongoDB]]
