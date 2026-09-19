@@ -1,1 +1,1 @@
-Welcome to the bookmark-manager-app wiki!
+Welcome to the ai-driven-ts-lab wiki!
